@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+/* Global styles */
+
+body{
+    background:#F8FAFC;
+    font-family:Inter,system-ui,sans-serif;
+}
+
+*{
+    box-sizing:border-box;
+}
+
+button{
+    cursor:pointer;
+}
